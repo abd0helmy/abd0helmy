@@ -89,7 +89,7 @@ My academic focus is in Machine Learning and Data Science, and I enjoy working o
 ## Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/abdo-helmy-9a034b32a/" target="_blank">
+  <a href="https://www.linkedin.com/in/abdohelmy/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Abdo%20Helmy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
